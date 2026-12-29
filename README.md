@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.svg" alt="Mikail Katircio — Software Engineering @ McGill" width="100%" />
+</p>
 <div align="center">
 
 # Hi there, I'm Mikail Katircio 👋
